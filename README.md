@@ -34,6 +34,10 @@ Prefer not to build? Double-click `number_finder.bat` (PowerShell version of the
 
 Issues and pull requests are welcome.
 
+## Credits
+
+Made by me, powered by Claude (Anthropic).
+
 ## License
 
 [MIT](LICENSE)
