@@ -1,2 +1,39 @@
-# a-number-guessing-game
-I was bored af so I make a number guessing game with Claude.
+# 🎯 A number guessing game
+
+**How many random shots does it take to hit your number?**
+
+A tiny Windows app that guesses random numbers until it finds yours, and shows every single try.
+
+## Features
+
+- Automatic range: 115 searches 0-200, 254 searches 0-300, up to 1,000,000
+- Live list of every try, with the winning guess highlighted
+- No repeated guesses within a search
+- Find, Stop and Clear buttons, plus Enter to search
+- No third-party dependencies
+
+## Build and run
+
+Requires Windows with .NET Framework 4 (included in Windows 10 and 11).
+
+1. Download or clone this repository.
+2. Double-click `build.bat`.
+3. Run `NumberFinder.exe`.
+
+Prefer not to build? Double-click `number_finder.bat` (PowerShell version of the same app; a console window may appear beside it).
+
+## Files
+
+| File | Purpose |
+|---|---|
+| `NumberFinder.cs` | App source code (C#, WinForms) |
+| `build.bat` | Builds the `.exe` |
+| `number_finder.bat` | Script-only version |
+
+## Contributing
+
+Issues and pull requests are welcome.
+
+## License
+
+[MIT](LICENSE)
