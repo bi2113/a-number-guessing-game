@@ -1,6 +1,6 @@
 # 🎯 A number guessing game
 
-**How many random shots does it take to hit your number?**
+**How many random tries does it take to hit your number?**
 
 A tiny Windows app that guesses random numbers until it finds yours, and shows every single try.
 
