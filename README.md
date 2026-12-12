@@ -1,4 +1,4 @@
-# 🎯 A number guessing game
+# A number guessing game
 
 **How many random tries does it take to hit your number?**
 
