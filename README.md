@@ -6,6 +6,9 @@ A tiny Windows app that guesses random numbers until it finds yours, and shows e
 
 ## Features
 
+v1.0.1
+- Added an app icon for the .exe and the window.
+
 v1.0.0
 - Automatic range: 115 searches 0-200, 254 searches 0-300, up to 1,000,000
 - Live list of every try, with the winning guess highlighted
