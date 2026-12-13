@@ -13,7 +13,6 @@ v1.1.1 (or v1.1.0)
 - Settings window (gear button) with dark mode and sound on/off
 - Custom range: set your own maximum, or leave it empty for automatic
 - Speed slider, from 2 guesses per second to instant
-- App icon
 - Your settings are saved between sessions
 
 v1.0.1
