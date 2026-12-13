@@ -44,6 +44,11 @@ Prefer not to build? Double-click `number_finder.bat` (PowerShell version of the
 | `build.bat` | Builds the `.exe` |
 | `number_finder.bat` | Script-only version |
 
+## Preview Images:
+
+v1.1.2
+<img width="723" height="481" alt="image" src="https://github.com/user-attachments/assets/228d43be-3a6e-4a4c-b451-a790792ef5c5" />
+
 ## Contributing
 
 Issues and pull requests are welcome.
