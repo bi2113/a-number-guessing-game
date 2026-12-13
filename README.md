@@ -46,9 +46,15 @@ Prefer not to build? Double-click `number_finder.bat` (PowerShell version of the
 
 ## Preview Images:
 
-v1.1.2:
+# v1.1.2:
+
+- Main UI:
 
 <img width="723" height="481" alt="image" src="https://github.com/user-attachments/assets/228d43be-3a6e-4a4c-b451-a790792ef5c5" />
+
+- Setting UI:
+
+<img width="390" height="480" alt="image" src="https://github.com/user-attachments/assets/1f81e762-0cb0-4dbf-b6f1-f24cd7e3a374" />
 
 ## Contributing
 
