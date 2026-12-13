@@ -6,6 +6,9 @@ A tiny Windows app that guesses random numbers until it finds yours, and shows e
 
 ## Features
 
+v1.1.2
+- Added a Reset button next to the speed slider to return to the default speed
+
 v1.1.1 (or v1.1.0)
 - Settings window (gear button) with dark mode and sound on/off
 - Custom range: set your own maximum, or leave it empty for automatic
