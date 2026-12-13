@@ -46,7 +46,7 @@ Prefer not to build? Double-click `number_finder.bat` (PowerShell version of the
 
 ## Preview Images:
 
-# v1.1.2:
+v1.1.2:
 
 - Main UI:
 
