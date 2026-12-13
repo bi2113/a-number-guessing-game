@@ -85,8 +85,10 @@ public class NumberFinder : Form
         rangeBox = Add<TextBox>(settings, 94, 115, 160, 26, "");
         Add<Label>(settings, 12, 146, 295, 40, "Any size. Higher = longer wait.\nLeave empty for automatic.").Font = new Font("Segoe UI", 8.5f);
         Add<Label>(settings, 12, 202, 290, 22, "Speed:  slow  >  instant");
-        slider = Add<TrackBar>(settings, 8, 226, 298, 45, "");
+        slider = Add<TrackBar>(settings, 8, 226, 220, 45, "");
         slider.Maximum = Rates.Length - 1;
+        Button reset = Add<Button>(settings, 232, 228, 70, 29, "Reset");
+        reset.Click += (s, e) => slider.Value = 4;   // default speed
         save = Add<Button>(settings, 12, 320, 82, 29, "Save");
         Button back = Add<Button>(settings, 102, 320, 82, 29, "Back");
 
