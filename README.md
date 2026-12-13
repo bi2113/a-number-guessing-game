@@ -6,7 +6,7 @@ A tiny Windows app that guesses random numbers until it finds yours, and shows e
 
 ## Features
 
-v1.1.1 (or 1.1.0)
+v1.1.1 (or v1.1.0)
 - Settings window (gear button) with dark mode and sound on/off
 - Custom range: set your own maximum, or leave it empty for automatic
 - Speed slider, from 2 guesses per second to instant
