@@ -4,6 +4,11 @@
 
 A tiny Windows app that guesses random numbers until it finds yours, and shows every single try.
 
+## Current Support
+
+- iOS (experimental) (16 or newer)
+- Windows (10-11)
+
 ## Features
 
 iOS(experimental)
