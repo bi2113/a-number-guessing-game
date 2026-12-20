@@ -1,0 +1,30 @@
+name: Build iOS app
+
+on:
+  workflow_dispatch:
+  push:
+    paths: ["ios/**", "project.yml", ".github/workflows/ios.yml"]
+
+jobs:
+  build:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate the Xcode project
+        run: xcodegen generate
+      - name: Build (unsigned)
+        run: |
+          xcodebuild -project NumberGuessingGame.xcodeproj -scheme NumberGuessingGame \
+            -configuration Release -sdk iphoneos -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO CODE_SIGNING_REQUIRED=NO CODE_SIGN_IDENTITY=""
+      - name: Package the .ipa
+        run: |
+          mkdir Payload
+          cp -R build/Build/Products/Release-iphoneos/NumberGuessingGame.app Payload/
+          zip -qr NumberGuessingGame.ipa Payload
+      - uses: actions/upload-artifact@v4
+        with:
+          name: NumberGuessingGame-ipa
+          path: NumberGuessingGame.ipa
