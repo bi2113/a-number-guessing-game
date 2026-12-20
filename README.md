@@ -70,11 +70,11 @@ iOS(experimental)
 
 - Main UI:
 
-<img width="1320" height="2868" alt="2026_12_20_13_18_58_IMG_0230" src="https://github.com/user-attachments/assets/974d5057-c810-4815-9a9f-1cfa5537ddb8" />
+<img width="250" alt="Main UI" src="https://github.com/user-attachments/assets/974d5057-c810-4815-9a9f-1cfa5537ddb8" />
 
 - Setting UI:
 
-<img width="1320" height="2868" alt="2026_12_20_13_19_49_IMG_0231" src="https://github.com/user-attachments/assets/37fefc73-be91-4810-bc04-d054627a861f" />
+<img width="250" alt="Settings UI" src="https://github.com/user-attachments/assets/37fefc73-be91-4810-bc04-d054627a861f" />
 
 v1.1.2:
 
