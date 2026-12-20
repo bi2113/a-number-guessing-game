@@ -6,7 +6,7 @@ A tiny Windows app that guesses random numbers until it finds yours, and shows e
 
 ## Features
 
-### v1.2.0
+iOS(experimental)
 - Experimental iPhone and iPad version (iOS 16 or newer), built with SwiftUI
 
 v1.1.2
