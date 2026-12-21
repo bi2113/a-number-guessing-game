@@ -6,7 +6,7 @@ A tiny Windows app that guesses random numbers until it finds yours, and shows e
 
 ## Current Support
 
-- iOS (experimental) (16 or newer)
+- iOS (experimental) (iOS 16 or newer)
 - Windows (10-11)
 
 ## Features
