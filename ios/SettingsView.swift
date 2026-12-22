@@ -1,18 +1,18 @@
 import SwiftUI
 
 struct SettingsView: View {
-    let onSave: (Bool, Bool, String, Int) -> Void
+    let onSave: (Int, Bool, String, Int) -> Void
     @Environment(\.dismiss) private var dismiss
 
-    @State private var dark: Bool
+    @State private var appearance: Int
     @State private var sound: Bool
     @State private var range: String
     @State private var speed: Double
     @State private var invalid = false
 
-    init(dark: Bool, sound: Bool, range: String, speed: Int,
-         onSave: @escaping (Bool, Bool, String, Int) -> Void) {
-        _dark = State(initialValue: dark)
+    init(appearance: Int, sound: Bool, range: String, speed: Int,
+         onSave: @escaping (Int, Bool, String, Int) -> Void) {
+        _appearance = State(initialValue: appearance)
         _sound = State(initialValue: sound)
         _range = State(initialValue: range)
         _speed = State(initialValue: Double(speed))
@@ -22,7 +22,14 @@ struct SettingsView: View {
     var body: some View {
         NavigationView {
             Form {
-                Toggle("Dark mode", isOn: $dark)
+                Section(header: Text("Appearance")) {
+                    Picker("Appearance", selection: $appearance) {
+                        Text("System").tag(0)
+                        Text("Light").tag(1)
+                        Text("Dark").tag(2)
+                    }
+                    .pickerStyle(.segmented)
+                }
                 Toggle("Sound when found", isOn: $sound)
 
                 Section(footer: Text("Any size. Higher = longer wait. Leave empty for automatic.")) {
@@ -63,7 +70,7 @@ struct SettingsView: View {
             guard let value = Game.parse(trimmed), value >= 1 else { invalid = true; return }
             stored = String(value)
         }
-        onSave(dark, sound, stored, Int(speed))
+        onSave(appearance, sound, stored, Int(speed))
         dismiss()
     }
 }

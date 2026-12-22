@@ -2,7 +2,7 @@ import SwiftUI
 
 struct ContentView: View {
     @StateObject private var game = Game()
-    @AppStorage("dark") private var dark = false
+    @AppStorage("appearance") private var appearance = 0
     @AppStorage("sound") private var sound = false
     @AppStorage("range") private var range = ""
     @AppStorage("speed") private var speed = Game.defaultSpeed
@@ -30,23 +30,8 @@ struct ContentView: View {
                 .foregroundColor(.secondary)
                 .frame(minHeight: 40)
 
-            ScrollViewReader { proxy in
-                List(0..<game.rows, id: \.self) { index in
-                    let item = game.row(index)
-                    HStack {
-                        Text(Game.format(item.number)).foregroundColor(.secondary)
-                        Spacer()
-                        Text(Game.format(item.guess))
-                    }
-                    .font(.system(.footnote, design: .monospaced))
-                    .listRowBackground(item.guess == game.targetValue && !game.running
-                                       ? Color.green.opacity(0.4) : Color.clear)
-                }
-                .listStyle(.plain)
-                .onChange(of: game.rows) { rows in
-                    if rows > 0 { proxy.scrollTo(rows - 1, anchor: .bottom) }
-                }
-            }
+            TriesTable(game: game)
+                .frame(maxWidth: .infinity, maxHeight: .infinity)
 
             HStack {
                 TextField("Number", text: $text)
@@ -63,14 +48,18 @@ struct ContentView: View {
             }
         }
         .padding()
-        .preferredColorScheme(dark ? .dark : nil)
-        .onAppear { game.speed = speed; game.playSound = sound }
+        .background(Color(.systemBackground).ignoresSafeArea())
+        .onAppear {
+            game.speed = speed
+            game.playSound = sound
+            applyAppearance(appearance)
+        }
+        .onChange(of: appearance) { value in applyAppearance(value) }
         .sheet(isPresented: $showSettings) {
-            SettingsView(dark: dark, sound: sound, range: range, speed: speed) { d, s, r, sp in
-                dark = d; sound = s; range = r; speed = sp
+            SettingsView(appearance: appearance, sound: sound, range: range, speed: speed) { a, s, r, sp in
+                appearance = a; sound = s; range = r; speed = sp
                 game.speed = sp; game.playSound = s
             }
-            .preferredColorScheme(dark ? .dark : nil)
         }
     }
 }
