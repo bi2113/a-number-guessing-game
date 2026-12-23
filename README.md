@@ -6,10 +6,18 @@ A tiny Windows app that guesses random numbers until it finds yours, and shows e
 
 ## Current Support
 
-- iOS (experimental) (iOS 16 or newer)
+- iOS (iOS 16 or newer)
 - Windows (10-11)
 
 ## Features
+
+v1.2.0
+- Support iOS and Windows
+- New iPhone and iPad version (iOS 16 or newer), built with SwiftUI
+- New look for Windows, matching the iPhone version: rounded buttons and a segmented Appearance picker (System, Light or Dark)
+- Every try is kept in the list, even for huge ranges, with no trimming
+- Faster: big ranges are prepared in the background, and the list only draws the rows on screen
+- Dark mode on iPhone now follows your phone by default
 
 iOS(experimental)
 - Experimental iPhone and iPad version (iOS 16 or newer), built with SwiftUI
@@ -70,6 +78,20 @@ Notes:
 | `.github/workflows/ios.yml` | Cloud build for the iOS app |
 
 ## Preview Images:
+
+v1.2.0:
+
+**iOS**
+
+| Main UI | Setting UI |
+|---|---|
+| <img width="250" alt="iOS Main UI" src="https://github.com/user-attachments/assets/2c0332ca-04ad-4657-9fbf-024eb84a064c" /> | <img width="250" alt="iOS Setting UI" src="https://github.com/user-attachments/assets/e657b0d1-e737-4c9a-af6a-865de75826e9" /> |
+
+**Windows**
+
+| Main UI | Setting UI |
+|---|---|
+| <img width="280" alt="Windows Main UI" src="https://github.com/user-attachments/assets/f5db3d5f-e8ee-4d26-bfac-8fdc0d609d3e" /> | <img width="280" alt="Windows Setting UI" src="https://github.com/user-attachments/assets/2bf49187-7a9d-42e9-9775-2c2622610d73" /> |
 
 iOS(experimental)
 
