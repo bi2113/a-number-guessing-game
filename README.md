@@ -53,8 +53,6 @@ Prefer not to build? Double-click `number_finder.bat` (PowerShell version of the
 
 ## iPhone / iPad (experimental)
 
-> Experimental: the iOS version may be unstable and has only been tested on one iPhone.
-
 It isn't on the App Store, so you install it yourself (iOS 16 or newer):
 
 1. Download `NumberGuessingGame.ipa` from [Releases](https://github.com/bi2113/a-number-guessing-game/releases).
